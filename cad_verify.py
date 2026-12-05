@@ -22,7 +22,7 @@ import argparse, csv, io, json, os, re, struct, subprocess, sys, time, zipfile
 from pathlib import Path
 
 SKIP_DIRS = {".git", "node_modules", ".github"}
-PRIORITY = ["/shell/"]
+PRIORITY = ["fighter-jet/tooling/", "fighter-jet/shell/airframe.scad", "/shell/"]
 
 def walk(repo, exts):
     for root, dirs, files in os.walk(repo):
