@@ -2,8 +2,18 @@ name: Category smoke
 
 on:
   pull_request:
+    paths:
+      - "**/*.py"
+      - "tests/**"
+      - ".github/workflows/category-smoke.yml"
+      - "!**/*.md"
   push:
     branches: [main]
+    paths:
+      - "**/*.py"
+      - "tests/**"
+      - ".github/workflows/category-smoke.yml"
+      - "!**/*.md"
 
 permissions:
   contents: read
